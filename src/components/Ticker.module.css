@@ -1,0 +1,37 @@
+.bar {
+  background: var(--accent);
+  padding: 10px 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.track {
+  display: flex;
+  gap: 0;
+  animation: ticker 35s linear infinite;
+  white-space: nowrap;
+  width: max-content;
+}
+
+.item {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--black);
+  padding: 0 32px;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sep {
+  color: rgba(0,0,0,0.3);
+  font-size: 8px;
+}
+
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
